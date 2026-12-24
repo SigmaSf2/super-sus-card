@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Супер Сус — візитна картка</title>
+  <meta name="description" content="Візитна картка українського блогера Супер Суса. Навчальна робота на HTML, CSS та Bootstrap 5.">
+
+  <!-- Bootstrap 5 та іконки -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Шрифти -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;900&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Власні стилі -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Меню -->
+  <nav class="navbar navbar-expand-md sticky-top" aria-label="Головне меню">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Супер Сус</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Відкрити меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">Про блогера</a></li>
+          <li class="nav-item"><a class="nav-link" href="#video">Відео</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- Візитна картка -->
+    <header class="wall">
+      <div class="container">
+        <div class="card plate mx-auto">
+          <span class="screw screw-tl"></span><span class="screw screw-tr"></span>
+          <span class="screw screw-bl"></span><span class="screw screw-br"></span>
+          <div class="row g-0 align-items-stretch">
+            <div class="col-md-5">
+              <svg class="tunnel" viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" role="img"
+                   aria-label="Малюнок: тунель метро, у якому стоїть людина з ліхтарем">
+                <defs>
+                  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#ffe9a8"/>
+                    <stop offset=".35" stop-color="#f2b632" stop-opacity=".75"/>
+                    <stop offset="1" stop-color="#f2b632" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="480" fill="#17352e"/>
+                <!-- кільця тюбінгу -->
+                <g stroke="#0f2621" stroke-width="5">
+                  <circle cx="200" cy="230" r="270" fill="#1d4339"/>
+                  <circle cx="200" cy="231" r="222" fill="#245246"/>
+                  <circle cx="200" cy="232" r="180" fill="#2c6253"/>
+                  <circle cx="200" cy="233" r="144" fill="#367361"/>
+                  <circle cx="200" cy="234" r="114" fill="#438570"/>
+                  <circle cx="200" cy="235" r="89" fill="#5a9a80"/>
+                  <circle cx="200" cy="236" r="69" fill="#7fb290"/>
+                </g>
+                <!-- підлога та рейки -->
+                <path d="M160 292 L240 292 L400 480 L0 480 Z" fill="#12291f"/>
+                <g stroke="#6d5a3a" stroke-linecap="round">
+                  <path d="M168 306H232" stroke-width="4"/>
+                  <path d="M155 326H245" stroke-width="6"/>
+                  <path d="M136 354H264" stroke-width="9"/>
+                  <path d="M110 394H290" stroke-width="13"/>
+                  <path d="M74 448H326" stroke-width="18"/>
+                </g>
+                <path d="M182 292 L100 480 M218 292 L300 480" stroke="#c3cdc4" stroke-width="6" fill="none"/>
+                <!-- людина з ліхтарем -->
+                <circle cx="200" cy="196" r="120" fill="url(#glow)"/>
+                <g fill="#0d1f1a">
+                  <circle cx="200" cy="200" r="17"/>
+                  <path d="M174 224 Q200 210 226 224 L232 284 L220 286 L216 262 L216 344 L203 344 L200 290 L197 344 L184 344 L184 262 L180 286 L168 284 Z"/>
+                </g>
+                <path d="M183 196 A17 17 0 0 1 217 196 Z" fill="#c8372d"/>
+                <circle cx="200" cy="191" r="6" fill="#fffbe6"/>
+              </svg>
+            </div>
+            <div class="col-md-7">
+              <div class="card-body plate-body">
+                <h1 class="card-title">Супер Сус</h1>
+                <p class="role">Блогер, дослідник підземель</p>
+                <ul class="list-unstyled facts">
+                  <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i>Київ, Україна</li>
+                  <li><i class="bi bi-youtube" aria-hidden="true"></i>На YouTube з квітня 2017 року</li>
+                  <li><i class="bi bi-camera-video-fill" aria-hidden="true"></i>Бункери, тунелі, покинуті заводи</li>
+                </ul>
+                <div class="d-flex flex-wrap gap-2">
+                  <a class="btn btn-main" href="https://www.youtube.com/channel/UCc1lGoEVffJmXTrtd6GCn_A" target="_blank" rel="noopener">Дивитися канал</a>
+                  <a class="btn btn-line" href="#contacts">Контакти</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Про блогера -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <h2>Про блогера</h2>
+            <p class="lead">Супер Сус — український ютубер, який спускається туди, куди зазвичай не водять екскурсій.</p>
+            <p>Він знімає влоги про міські підземелля та покинуті об’єкти радянських часів: колектори, шахти метро, бункери й фабрики. Виходить не сухий репортаж, а пригода з гумором, друзями та великою кількістю бруду.</p>
+            <p class="mb-0">За межами України він став відомим у 2022 році, коли уривки з його відео під фонк-музику розійшлися в TikTok.</p>
+          </div>
+          <div class="col-lg-5">
+            <table class="table stats mb-2">
+              <caption>Канал станом на квітень 2025 року, дані vidIQ</caption>
+              <tbody>
+                <tr><th scope="row">Підписники</th><td>2,11 млн</td></tr>
+                <tr><th scope="row">Перегляди</th><td>277 млн</td></tr>
+                <tr><th scope="row">Відео</th><td>350</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Відео -->
+    <section id="video" class="section section-green">
+      <div class="container">
+        <h2>З чого почати перегляд</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <a class="card video h-100" href="https://youtu.be/0xvaQ-BIFDk" target="_blank" rel="noopener">
+              <div class="card-body">
+                <h3 class="card-title">Сталінське метро під водою</h3>
+                <p class="card-text">Занурення в затоплений тунель, де піднялася вода.</p>
+                <span class="watch"><i class="bi bi-play-fill" aria-hidden="true"></i>Дивитися</span>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a class="card video h-100" href="https://youtu.be/GKZBnmj_LBw" target="_blank" rel="noopener">
+              <div class="card-body">
+                <h3 class="card-title">На човні в колектор</h3>
+                <p class="card-text">Прогулянка Дніпром, що закінчується просто під землею.</p>
+                <span class="watch"><i class="bi bi-play-fill" aria-hidden="true"></i>Дивитися</span>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a class="card video h-100" href="https://youtu.be/3kX84R2GdGs" target="_blank" rel="noopener">
+              <div class="card-body">
+                <h3 class="card-title">Паризькі катакомби</h3>
+                <p class="card-text">Вилазка до підземного «міста мертвих» у столиці Франції.</p>
+                <span class="watch"><i class="bi bi-play-fill" aria-hidden="true"></i>Дивитися</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакти -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <h2>Контакти</h2>
+        <div class="list-group list-group-flush contacts">
+          <a class="list-group-item list-group-item-action" href="https://www.youtube.com/channel/UCc1lGoEVffJmXTrtd6GCn_A" target="_blank" rel="noopener">
+            <i class="bi bi-youtube" aria-hidden="true"></i><span>YouTube</span><small>Супер Сус</small></a>
+          <a class="list-group-item list-group-item-action" href="https://www.instagram.com/sssuper_sus/" target="_blank" rel="noopener">
+            <i class="bi bi-instagram" aria-hidden="true"></i><span>Instagram</span><small>@sssuper_sus</small></a>
+          <a class="list-group-item list-group-item-action" href="https://t.me/ssupersus" target="_blank" rel="noopener">
+            <i class="bi bi-telegram" aria-hidden="true"></i><span>Telegram</span><small>@ssupersus</small></a>
+          <a class="list-group-item list-group-item-action" href="https://www.patreon.com/super_sus" target="_blank" rel="noopener">
+            <i class="bi bi-heart-fill" aria-hidden="true"></i><span>Patreon</span><small>super_sus</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="mb-0">Навчальна робота з дисципліни «Інформаційні технології». Це фанатська сторінка, а не офіційний сайт Супер Суса.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
